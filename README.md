@@ -1,69 +1,69 @@
-# Django-WebApp       <img alt="GitHub" src="https://img.shields.io/github/license/smahesh29/Django-WebApp">
+# 📂 Django WebApp – File Upload & Download System
 
+A **Django-based web application** that allows users to **upload and download files** (MP3, Video, etc.) with user authentication, pagination, and a clean UI.
 
-This project was done by me as a assignment for an internship.
+This project demonstrates a real-world **media sharing platform** built using Django.
 
-<h2>Assignment Problem Statement:</h2>
+---
 
-<h4>Part 1:</h4>
-<ol>
-    <li>Create a web-app where a user can login.</li>
-    <li>User can upload files.</li>
-    <li>User can view his/her uploaded files.</li>
-</ol>
+## ✨ Project Overview
 
-<h4>Part 2:</h4>
-<ol>
-     <li>User can search and view profile of other users.</li>
-     <li>They can share their uploaded files with any of those users.</li>
-     <li>Users can see the shared files by other users also in uploaded files.</li>
-</ol>
+- Users can upload media files (audio / video)
+- Files are displayed in card-based layout
+- Other users can download shared files
+- Authentication system (Login / Sign Up)
+- Pagination for better user experience
+- Clean & responsive frontend
 
-<h4>Additional Features:</h4>
-<ol>
-    <li>In users profile user can set his/her profile picture.</li>
-    <li>Users can download other users uploaded files.</li>
-    <li>The user can upload any type of files such as images, videos, text files and also different types of programs like python code, java code, etc.</li>
-</ol>
-    
-<h2>Technologies Used:</h2>
-<ul>
-    <li>Python</li>
-    <li>Django</li>
-    <li>Bootstrap</li>
-    <li>JavaScript</li>
-</ul>
-    
-<h2>Additional Python Modules Required:</h2>
-<ul>
-    <li>Django</li>
-    <li>django-crispy-forms</li>
-    <li>Pillow</li>
-</ul>
-  
-<h2>Note :</h2>
+---
 
-<b>The Secret_Key required for the execution and debugging of project is not removed from the project code. So you can use the project as your college mini-project or by using the project code you can build your own project.</b>
+## 🚀 Features
 
-<h2>Usage :</h2>
+<details>
+<summary>Click to expand 👇</summary>
 
-    python django_web_app/manage.py makemigrations
+### 🔐 Authentication
+- User Sign Up
+- User Login / Logout
+- User profile avatar support
 
-    python django_web_app/manage.py migrate
+### 📤 File Upload
+- Upload MP3, Video & other media files
+- Add title & description while uploading
+- Files stored using Django Media system
 
-    python django_web_app/manage.py runserver
-    
-   In your web browser enter the address : http://localhost:8000 or http://127.0.0.1:8000/
+### 📥 File Download
+- Download button for each uploaded file
+- Secure file handling
 
-# Working:
-[![Watch the video](https://img.youtube.com/vi/qIK-vfTig6c/0.jpg)](https://youtu.be/qIK-vfTig6c)
+### 🖼 UI Features
+- Card-based file listing
+- User avatar with username
+- Pagination (Next, Previous, Page numbers)
+- Search bar in navbar
 
-# Screenshots : 
-<img src="Screenshots/New Tab - Google Chrome 03-12-2019 19_14_36.png" height="400" width="800">
-<img src="Screenshots/New Tab - Google Chrome 03-12-2019 19_14_51.png" height="400" width="800">
-<img src="Screenshots/New Tab - Google Chrome 03-12-2019 19_14_44.png" height="400" width="800">
-<img src="Screenshots/New Tab - Google Chrome 03-12-2019 19_15_47.png" height="400" width="800">
-<img src="Screenshots/New Tab - Google Chrome 03-12-2019 19_16_14.png" height="400" width="800">
-<img src="Screenshots/Django WebApp - Google Chrome 04-12-2019 13_41_50.png" height="400" width="800">
-<img src="Screenshots/Django WebApp - Google Chrome 03-12-2019 20_48_45.png" height="400" width="800">
+</details>
+
+---
+
+## 🛠 Tech Stack
+
+<details>
+<summary>Click to expand 👇</summary>
+
+- **Backend:** Django (Python)
+- **Frontend:** HTML, CSS, Bootstrap
+- **Database:** SQLite
+- **Authentication:** Django Auth System
+- **Media Handling:** Django Media Files
+- **Version Control:** Git & GitHub
+
+</details>
+
+---
+
+## 📂 Project Structure
+
+<details>
+<summary>Click to expand 👇</summary>
 
